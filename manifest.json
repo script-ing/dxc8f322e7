@@ -309,6 +309,11 @@
    "frames": 2752,
    "bytes": 800832,
    "src": "The Legendary Z-Moves.mp3"
+  },
+  "terasfx": {
+   "frames": 1162,
+   "bytes": 338142,
+   "src": "newsound.mp3"
   }
  }
 }
