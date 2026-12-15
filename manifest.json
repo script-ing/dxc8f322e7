@@ -314,6 +314,11 @@
    "frames": 1162,
    "bytes": 338142,
    "src": "newsound.mp3"
+  },
+  "battle": {
+   "frames": 8151,
+   "bytes": 2371941,
+   "src": "battle.mp3"
   }
  }
 }
